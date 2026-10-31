@@ -1,0 +1,30 @@
+{
+  "provider": "Yahoo Finance (NSE index close levels; secondary source)",
+  "retrieved_utc": "2026-10-31T06:57:27.972785+00:00",
+  "series": {
+    "NIFTY_50": {
+      "symbol": "^NSEI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?period1=1483228800&period2=1640995200&interval=1d",
+      "raw_sha256": "2b0f8bd9492b4bf35d0e1eab96fa164360b74555d72f58ebbc729706e0c14591",
+      "observations": 1232
+    },
+    "NIFTY_BANK": {
+      "symbol": "^NSEBANK",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?period1=1483228800&period2=1640995200&interval=1d",
+      "raw_sha256": "4ee6b1e785630ca8298fd73a55814a4e80547ce6400b151f3daafaed59d21d7e",
+      "observations": 1234
+    },
+    "NIFTY_IT": {
+      "symbol": "^CNXIT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXIT?period1=1483228800&period2=1640995200&interval=1d",
+      "raw_sha256": "f27a0bf9a19ddedc038e5890098c7819110e3bdf16d0ea22d35049110a8111ab",
+      "observations": 1234
+    }
+  },
+  "start": "2017-01-02",
+  "end": "2021-12-31",
+  "rows": 1232,
+  "alignment": "Intersection of observed trading dates; no forward filling",
+  "price_type": "Price index close, not total return; no dividend reinvestment",
+  "csv_sha256": "0986574ee437ba69b9b319083fcf9f1c84dbe43c4ed7f632a397b0092bb8a26d"
+}
